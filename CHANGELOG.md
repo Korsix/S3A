@@ -1,0 +1,18 @@
+# Changelog
+
+## 2026-12-23
+
+### S3A Port
+- Board thickness changed from 0.8 mm to **1.2 mm** after a fit test with printed dummies: 1.6 mm did not go in, 0.8 mm fell out.
+- LED1 changed to WS2812B-2020-V6 (LCSC C52917434), which is rated from 3.3 V.
+- C12 and C13 marked DNP. They are optional antenna-matching parts.
+- Bare pads (J1, G0, GND) removed from the BOM.
+- Added a printed support for the USB contact area.
+
+### S3A Anchor
+- First published version: schematic, 4-layer PCB, NFC antenna board and BOM.
+- Antenna-tuning parts are listed in the BOM as CT1–CT8 and LT1–LT3. They have no place on the PCB.
+
+## 2026-12-16
+
+- First S3A Port files.
