@@ -16,9 +16,11 @@ A USB-A dongle where the PCB is the plug. 12 × 18.7 mm, 2 layers.
 
 ```
 easyeda/       EasyEDA sources: schematic and PCB
-fabrication/   Gerber_S3A-port.zip, BOM_S3A-port.csv (LCSC numbers)
+fabrication/   Gerber_S3A-port.zip
 docs/          Schematic, PCB images, USB-A edge footprint
 ```
+
+All parts, prices and links are in [BOM_S3A-port.csv](../../../BOM_S3A-port.csv).
 
 ## 1. Order the PCB
 
@@ -57,6 +59,7 @@ Once the board works, glue on the [printed support](../../../enclosure/s3a-port/
 
 ## Notes
 
+- C4–C7 and C11 are listed in the BOM as C1525. The part in the schematic (C53084459) is not available on LCSC. Both are 100 nF, 0402.
 - EasyEDA reports two unfinished connections (G19 and G20). They are the duplicate pins of D1, joined inside the chip, so they can be ignored.
 - LED1 is powered from GPIO34. Limit its brightness: full white is about 36 mA, close to what one GPIO can supply.
 - Radio range has not been measured. The antenna has little free space around it.

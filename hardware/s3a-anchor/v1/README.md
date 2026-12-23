@@ -20,7 +20,7 @@ Handheld multi-radio device. 60 × 90 mm, 4 layers, parts on both sides.
 
 ```
 easyeda/       Sources: schematic, main PCB, NFC antenna PCB
-fabrication/   Gerber_S3A-Anchor.zip, Gerber_S3A-Anchor-NFC-antenna.zip, BOM_S3A-Anchor.csv
+fabrication/   Gerber_S3A-Anchor.zip, Gerber_S3A-Anchor-NFC-antenna.zip
 docs/          Schematic and board images
 ```
 
@@ -36,7 +36,9 @@ docs/          Schematic and board images
 
 RF tracks are 0.36 mm wide, calculated for 50 Ω on that stackup. Another stackup changes this.
 
-Also needed, not in the BOM: display, touch FPC, single-cell Li-ion battery (at least 3 A), vibration motor, antennas, U.FL pigtails, thin ferrite sheet for the NFC antenna.
+All parts are in [BOM_S3A-Anchor.csv](../../../BOM_S3A-Anchor.csv), including the display, battery, antennas, U.FL cables, vibration motor and ferrite sheet. When ordering the display, choose the capacitive touch version. The battery must supply at least 3 A.
+
+The listed battery has a different plug, so its wires have to be joined to the JST-PH cable from the BOM. Join them one at a time, insulate each joint and check the polarity on J2 first.
 
 **Before ordering, print the board outline 1:1 and try the display on it.** It sits above components (BZ1, the edge of J6, connectors), so check its height and whether the FPC cables reach.
 
