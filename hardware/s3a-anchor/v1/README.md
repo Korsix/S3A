@@ -36,7 +36,7 @@ docs/          Schematic and board images
 
 RF tracks are 0.36 mm wide, calculated for 50 Ω on that stackup. Another stackup changes this.
 
-All parts are in [BOM_S3A-Anchor.csv](../../../BOM_S3A-Anchor.csv), including the display, battery, antennas, U.FL cables, vibration motor and ferrite sheet. When ordering the display, choose the capacitive touch version. The battery must supply at least 3 A.
+All parts are in [BOM_S3A-Anchor.csv](../../../BOM_S3A-Anchor.csv), including the display, battery, antennas, U.FL cables, vibration motor and ferrite sheet. When ordering the display, choose ST7789V, capacitive touch, and the version with the long plug-in FPC. The board is laid out for the 50.0 × 69.2 mm module. The battery must supply at least 3 A.
 
 The listed battery has a different plug, so its wires have to be joined to the JST-PH cable from the BOM. Join them one at a time, insulate each joint and check the polarity on J2 first.
 
@@ -44,8 +44,9 @@ The listed battery has a different plug, so its wires have to be joined to the J
 
 ## 2. Solder
 
-1. Paste and reflow the side with U1, U5 and U6 first.
-2. Solder the other side with hot air.
+1. Paste and reflow the bottom side first: U1 (ESP32), U6 (CC1101) and the parts around them.
+2. Solder the top side with hot air: U5 (PN532), U2 (IP5306), U3 (buck converter) and the LED matrix.
+   Keep the bottom side cool so its parts stay in place.
 3. Add connectors, SMA sockets and the buzzer last.
 4. Leave C68 and C69 empty.
 5. The vibration motor connects to pads V+ and V−. Its wires go through the holes next to them.

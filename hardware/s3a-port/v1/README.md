@@ -9,7 +9,7 @@ A USB-A dongle where the PCB is the plug. 12 × 18.7 mm, 2 layers.
 | MCU | ESP32-S3-PICO-1-N8R2 (8 MB flash, 2 MB PSRAM), native USB |
 | Power | NCP167BMX330TBG 3.3 V LDO |
 | Protection | USBLC6-2P6 on D+ / D− |
-| Antenna | Johanson 2450AT18A100E with an optional matching network |
+| Antenna | Walsin RFANT3216120A5T with a matching network |
 | LED | WS2812B-2020-V6 |
 
 ## Files
@@ -36,7 +36,7 @@ Measure the finished board. A 1.2 mm PCB usually varies by about ±10 %, and tha
 ## 2. Solder
 
 1. Apply paste through the stencil and place all parts on the top side.
-2. **Leave C12 and C13 empty.** They are only for antenna matching. R2, R3 and R4 stay 0 Ω.
+2. **Leave C12 and C13 empty.** They are only for antenna matching. Fit 6.8 nH at R2 (next to the antenna). R3 and R4 stay 0 Ω.
 3. Reflow on a hot plate or with hot air. Check U1 for bridges.
 4. Keep solder joints below 0.7 mm so the printed support sits flat. Keep the USB contacts on the back clean.
 
@@ -59,7 +59,7 @@ Once the board works, glue on the [printed support](../../../enclosure/s3a-port/
 
 ## Notes
 
-- C4–C7 and C11 are listed in the BOM as C1525. The part in the schematic (C53084459) is not available on LCSC. Both are 100 nF, 0402.
+- R2 is a 6.8 nH inductor, not a resistor. The Walsin antenna (AE1) needs it in series.
 - EasyEDA reports two unfinished connections (G19 and G20). They are the duplicate pins of D1, joined inside the chip, so they can be ignored.
 - LED1 is powered from GPIO34. Limit its brightness: full white is about 36 mA, close to what one GPIO can supply.
 - Radio range has not been measured. The antenna has little free space around it.

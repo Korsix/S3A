@@ -14,7 +14,7 @@ ID,Name,Designator,Footprint,Used on board,Quantity,Price,Line total,Manufacture
 13,4.7uF,C31,C0402,1,50,0.0064,0.32,CL05A475MP5NRNC,SAMSUNG,LCSC,C23733,https://www.lcsc.com/product-detail/C23733.html
 14,1uF,"C65,C66,C67",C0402,3,100,0.004,0.4,CL05A105KA5NQNC,SAMSUNG,LCSC,C52923,https://www.lcsc.com/product-detail/C52923.html
 15,10uF,"C70,C71,C72,C73,C74,C75,C76,C77,C78,C79,C80,C81,C82,C83",C1206,14,15,0.082,1.23,TCC1206X5R106K500HT,CCTC,LCSC,C5448914,https://www.lcsc.com/product-detail/C5448914.html
-16,22uF,"C84,C85,C86,C87",C1206,4,5,0.0808,0.404,CGA1206X5R226K250NT,HRE,LCSC,C6119965,https://www.lcsc.com/product-detail/C6119965.html
+16,22uF,"C84,C85,C86,C87",C1206,4,5,0.076,0.38,CGA1206X5R226K250NT,HRE,LCSC,C6119965,https://www.lcsc.com/product-detail/C6119965.html
 17,100pF NFC tuning,"CT1,CT2",C0402,2,100,0.0016,0.16,0402CG101J500NT,FH,LCSC,C1546,https://www.lcsc.com/product-detail/C1546.html
 18,120pF NFC tuning,"CT3,CT4",C0402,2,100,0.0039,0.39,0402N121G500CT,Walsin,LCSC,C396705,https://www.lcsc.com/product-detail/C396705.html
 19,0.5pF Wi-Fi tuning,CT5,C0402,1,100,0.0042,0.42,0402CG0R5B500NT,FH,LCSC,C285052,https://www.lcsc.com/product-detail/C285052.html
@@ -25,14 +25,14 @@ ID,Name,Designator,Footprint,Used on board,Quantity,Price,Line total,Manufacture
 24,B5819W,"D2,D3",SOD-123_L2.7-W1.6-LS3.7-RD-1,2,20,0.0239,0.478,B5819W SL,CJ,LCSC,C8598,https://www.lcsc.com/product-detail/C8598.html
 25,IR26-21C/L110/TR8,"D4,D5",LED-SMD_L3.2-W1.6-RD_IR26-21C-L110-TR8,2,10,0.0505,0.505,IR26-21C/L110/TR8,EVERLIGHT,LCSC,C73929,https://www.lcsc.com/product-detail/C73929.html
 26,600Ω,"FB1,FB2",L0402,2,50,0.0044,0.22,FCM1005KF-601T05,TAI-TECH,LCSC,C133929,https://www.lcsc.com/product-detail/C133929.html
-27,USB-C connector 16-pin,J1,USB-C-SMD_TYPE-C16PIN-SHOUHAN,1,5,0.1109,0.5545,TYPE-C-16PIN,JXTCONN,LCSC,C53207801,https://www.lcsc.com/product-detail/C53207801.html
-28,Battery connector JST-PH 2-pin,J2,CONN-SMD_JST-PH-2-SMT-RA,1,10,0.0472,0.472,XY-S2B-PH-SM4-TB,XYECONN,LCSC,C54582899,https://www.lcsc.com/product-detail/C54582899.html
-29,microSD slot,J3,SDCARD-SMD_CQMICRO_SDCARD_CQ036_HMA19PSMT,1,5,0.1942,0.971,TF-01A,韩国韩荣,LCSC,C91145,https://www.lcsc.com/product-detail/C91145.html
-30,FPC connector 18-pin 0.5mm,J4,FPC-SMD_18P-P0.50_FPC-0.5-18P-HYH2.0,1,5,0.1976,0.988,FPC 0.5-18P HYH2.0,SHOU HAN,LCSC,C6364663,https://www.lcsc.com/product-detail/C6364663.html
-31,FPC connector 6-pin 0.5mm,J5,FPC-SMD_6P-P0.50_FPC-0.5-6P-HYH2.0,1,5,0.1587,0.7935,FPC 0.5-6P HYH2.0,SHOU HAN,LCSC,C6364657,https://www.lcsc.com/product-detail/C6364657.html
-32,Pin header 12-pin,J6,HDR-SMD_12P-P2.54-H-F-L11.5,1,1,0.4945,0.4945,X6511FRS-12-C85D30,XKB Connection,LCSC,C5142245,https://www.lcsc.com/product-detail/C5142245.html
+27,USB-C connector 16-pin,J1,USB-C-SMD_TYPE-C16PIN-SHOUHAN,1,5,0.0777,0.3885,TYPE-C-16PIN,JXTCONN,LCSC,C53207801,https://www.lcsc.com/product-detail/C53207801.html
+28,Battery connector JST-PH 2-pin,J2,CONN-SMD_JST-PH-2-SMT-RA,1,10,0.0425,0.425,XY-S2B-PH-SM4-TB,XYECONN,LCSC,C54582899,https://www.lcsc.com/product-detail/C54582899.html
+29,microSD slot,J3,SDCARD-SMD_CQMICRO_SDCARD_CQ036_HMA19PSMT,1,5,0.1787,0.8935,TF-01A,韩国韩荣,LCSC,C91145,https://www.lcsc.com/product-detail/C91145.html
+30,FPC connector 18-pin 0.5mm,J4,FPC-SMD_18P-P0.50_FPC-0.5-18P-HYH2.0,1,5,0.1878,0.939,FPC 0.5-18P HYH2.0,SHOU HAN,LCSC,C6364663,https://www.lcsc.com/product-detail/C6364663.html
+31,FPC connector 6-pin 0.5mm,J5,FPC-SMD_6P-P0.50_FPC-0.5-6P-HYH2.0,1,5,0.1508,0.754,FPC 0.5-6P HYH2.0,SHOU HAN,LCSC,C6364657,https://www.lcsc.com/product-detail/C6364657.html
+32,Pin header 12-pin,J6,HDR-SMD_12P-P2.54-H-F-L11.5,1,1,0.4698,0.4698,X6511FRS-12-C85D30,XKB Connection,LCSC,C5142245,https://www.lcsc.com/product-detail/C5142245.html
 33,U.FL-R-SMT-1(80),"J7,J8",RF-SMD_FRF05002-JSS103M,2,5,0.1016,0.508,U.FL-R-SMT-1(80),HRS,LCSC,C88374,https://www.lcsc.com/product-detail/C88374.html
-34,HL-SMA-KHDC5T,"J9,J10,J11",SMA-SMD_HL-SMA-KHDC5T,3,3,3.2125,9.6375,HL-SMA-KHDC5T,HenryTech,LCSC,C19712117,https://www.lcsc.com/product-detail/C19712117.html
+34,HL-SMA-KHDC5T,"J9,J10,J11",SMA-SMD_HL-SMA-KHDC5T,3,3,2.8913,8.6739,HL-SMA-KHDC5T,HenryTech,LCSC,C19712117,https://www.lcsc.com/product-detail/C19712117.html
 35,22nH,L1,L0402,1,50,0.0247,1.235,LQG15HS22NJ02D,muRata,LCSC,C12670,https://www.lcsc.com/product-detail/C12670.html
 36,27nH,"L2,L3,L4",L0402-RD,3,50,0.0184,0.92,LQG15HS27NJ02D,muRata,LCSC,C12669,https://www.lcsc.com/product-detail/C12669.html
 37,560nH,"L5,L6",IND-SMD_L1.6-W0.8-1,2,5,0.1139,0.5695,LQW18CNR56J00D,muRata,LCSC,C91630,https://www.lcsc.com/product-detail/C91630.html
@@ -61,7 +61,7 @@ ID,Name,Designator,Footprint,Used on board,Quantity,Price,Line total,Manufacture
 60,453kΩ,R46,R0603,1,100,0.0016,0.16,0603WAF4533T5E,UNI-ROYAL,LCSC,C25818,https://www.lcsc.com/product-detail/C25818.html
 61,1MΩ,"R47,R48",R0402,2,100,0.0009,0.09,0402WGF1004TCE,UNI-ROYAL,LCSC,C26083,https://www.lcsc.com/product-detail/C26083.html
 62,5-way joystick SKRHABE010,SW1,SW-SMD_SKRHABE010,1,1,0.7801,0.7801,SKRHABE010,ALPSALPINE,LCSC,C139794,https://www.lcsc.com/product-detail/C139794.html
-63,Side button TS24CA,"SW2,SW3,SW4",SW-SMD_2P-TS24CA,3,20,0.0245,0.49,TS24CA,SHOU HAN,LCSC,C393942,https://www.lcsc.com/product-detail/C393942.html
+63,Side button TS24CA,"SW2,SW3,SW4",SW-SMD_2P-TS24CA,3,20,0.0233,0.466,TS24CA,SHOU HAN,LCSC,C393942,https://www.lcsc.com/product-detail/C393942.html
 64,ESP32-S3-PICO-1-N8R2,U1,QFN-56_L7.0-W7.0-P0.40-TL-EP4.0,1,1,9.452,9.452,ESP32-S3-PICO-1-N8R2,ESPRESSIF,LCSC,C7558093,https://www.lcsc.com/product-detail/C7558093.html
 65,IP5306-I2C,U2,ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP2.0,1,5,0.3543,1.7715,IP5306-I2C,INJOINIC,LCSC,C488349,https://www.lcsc.com/product-detail/C488349.html
 66,TLV62569DRLR,U3,SOT-563_L1.6-W1.2-P0.50-LS1.6-BL,1,5,0.2236,1.118,TLV62569DRLR,TI,LCSC,C163217,https://www.lcsc.com/product-detail/C163217.html
@@ -70,14 +70,14 @@ ID,Name,Designator,Footprint,Used on board,Quantity,Price,Line total,Manufacture
 69,CC1101RGPR sub-GHz transceiver,U6,QFN-20_L4.0-W4.0-P0.5-TL-EP,1,1,1.9289,1.9289,CC1101RGPR,TI,LCSC,C29953,https://www.lcsc.com/product-detail/C29953.html
 70,SI24R1PATR2.4S,"U7,U8",WIRELM-SMD_8P-L19.0-W13.0-P1.27-TL,2,2,3.284,6.568,SI24R1PATR2.4S,Silicontra,LCSC,C42381997,https://www.lcsc.com/product-detail/C42381997.html
 71,TSOP75438WTT,U9,SENSOR-SMD_TSOP75336TT,1,1,2.2382,2.2382,TSOP75438WTT,VISHAY,LCSC,C7074088,https://www.lcsc.com/product-detail/C7074088.html
-72,Crystal 27.12MHz,Y1,CRYSTAL-SMD_4P-L3.2-W2.5-BL,1,1,0.1074,0.1074,X32252712MSB4SI,YXC,LCSC,C70591,https://www.lcsc.com/product-detail/C70591.html
-73,Crystal 26MHz,Y2,CRYSTAL-SMD_4P-L3.2-W2.5-BL,1,5,0.0796,0.398,XL2EL89CSI-111YLC-26M,YXC,LCSC,C41361566,https://www.lcsc.com/product-detail/C41361566.html
+72,Crystal 27.12MHz,Y1,CRYSTAL-SMD_4P-L3.2-W2.5-BL,1,10,0.0766,0.766,XL2EL89CSI-111YLC-27.12M,YXC,LCSC,C5444554,https://www.lcsc.com/product-detail/C5444554.html
+73,Crystal 26MHz,Y2,CRYSTAL-SMD_4P-L3.2-W2.5-BL,1,5,0.0765,0.3825,XL2EL89CSI-111YLC-26M,YXC,LCSC,C41361566,https://www.lcsc.com/product-detail/C41361566.html
 74,BSS138DWQ-7,Q1,SOT-363_L2.1-W1.3-P0.65-LS2.2-BL,1,5,0.2215,1.1075,BSS138DWQ-7,DIODES,LCSC,C3280240,https://www.lcsc.com/product-detail/C3280240.html
 75,Main PCB 60x90mm 4 layers (pack of 5),,,1,1,8,8,,,JLCPCB,,https://cart.jlcpcb.com/quote
 76,NFC antenna PCB 25x25mm 2 layers (pack of 5),,,1,1,2.2,2.2,,,JLCPCB,,https://cart.jlcpcb.com/quote
 77,SMT stencil (estimate),,,1,1,7,7,,,JLCPCB,,https://jlcpcb.com/pcb-stencil
 78,Shipping from JLCPCB (EuroPacket),,,,1,10.69,10.69,,,JLCPCB,,https://cart.jlcpcb.com/quote
-79,Display 2.8in ST7789 with GT911 capacitive touch,"J4,J5",,1,1,6.5,6.5,,Surenoo,AliExpress,,https://pl.aliexpress.com/item/1005004826120182.html
+79,Display 2.8in ST7789V 50x69.2mm with GT911 capacitive touch and plug-in FPC,"J4,J5",,1,1,8.06,8.06,,,AliExpress,,https://pl.aliexpress.com/item/1005005883163960.html
 80,Li-Po battery 3500mAh 3.7V 1C with PCM,J2,,1,1,9.6,9.6,AKU-15643,Akyga,Botland,AKU-15643,https://botland.com.pl/akumulatory-li-pol-1s-37v/15643-akumulator-li-pol-akyga-3500mah-1s-37v-zlacze-jst-bec-gniazdo-68x55x6mm-5904422324438.html
 81,JST-PH 2-wire cable for the battery,J2,,1,1,0.94,0.94,,,Kamami,562726,https://kamami.pl/en/jst-cables/562726-2-wire-cable-with-jst-ph-plug-with-angle-socket.html
 82,Antenna 2.4GHz 3dBi SMA male,"J9,J10",,2,2,2.44,4.88,,,Kamami,587368,https://kamami.pl/en/antennas/587368-24ghz-3dbi-wifi-antenna-with-68-cm-sma-connector-5906623468089.html
@@ -85,10 +85,10 @@ ID,Name,Designator,Footprint,Used on board,Quantity,Price,Line total,Manufacture
 84,U.FL to U.FL cable (pack of 10),"J7,J8",,2,1,6.45,6.45,,BEVOTOP,AliExpress,,https://pl.aliexpress.com/item/1005001479753123.html
 85,Vibration motor 10x2.7mm 3V,"V+,V-",,1,1,0.94,0.94,,,Botland,DNG-17920,https://botland.com.pl/silniki-wibracyjne/17920-mini-silnik-wibracyjny-10x27mm-3v-5904422300142.html
 86,Ferrite sheet for the NFC antenna,,,1,1,6.38,6.38,,,AliExpress,,https://pl.aliexpress.com/item/1005013656872578.html
-87,Shipping from AliExpress (display 14.09 PLN + ferrite 9.46 PLN),,,,1,5.67,5.67,,,AliExpress,,https://pl.aliexpress.com/
+87,Shipping from AliExpress (display 15.92 PLN + ferrite 9.46 PLN),,,,1,6.11,6.11,,,AliExpress,,https://pl.aliexpress.com/
 88,Shipping from Botland,,,,1,2.16,2.16,,,Botland,,https://botland.com.pl/
 89,Shipping from Kamami (estimate),,,,1,2.89,2.89,,,Kamami,,https://kamami.pl/
 90,Shipping from LCSC (estimate),,,,1,10,10,,,LCSC,,https://www.lcsc.com/
-91,Polish VAT 23% on LCSC and JLCPCB orders,,,,1,28.27,28.27,,,,,https://www.lcsc.com/faqs/shipping-delivering/customs-duties-taxes
+91,Polish VAT 23% on LCSC and JLCPCB orders,,,,1,28.09,28.09,,,,,https://www.lcsc.com/faqs/shipping-delivering/customs-duties-taxes
 92,EU import duty and handling fee (estimate: 13 customs codes x 5 EUR),,,,1,69.45,69.45,,,,,https://jlcpcb.com/help/article/eu-customs-reform-faq
-,Total including shipping,,,,,269.71,269.71,,,,,
+,Total including shipping,,,,,270.76,270.76,,,,,

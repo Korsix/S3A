@@ -1,18 +1,19 @@
 ID,Name,Designator,Footprint,Used on board,Quantity,Price,Line total,Manufacturer Part,Manufacturer,Supplier,Supplier Part,Link
-1,2450AT18A100E,AE1,ANT-SMD_L3.2-W1.6,1,1,0.9022,0.9022,2450AT18A100E,JOHANSON,LCSC,C89334,https://www.lcsc.com/product-detail/C89334.html
+1,RFANT3216120A5T,AE1,ANT-SMD_L3.2-W1.6,1,10,0.1144,1.144,RFANT3216120A5T,Walsin,LCSC,C127629,https://www.lcsc.com/product-detail/C127629.html
 2,1uF,"C1,C2,C8,C9,C10",C0402,5,100,0.004,0.4,CL05A105KA5NQNC,SAMSUNG,LCSC,C52923,https://www.lcsc.com/product-detail/C52923.html
 3,10uF,C3,C0402,1,100,0.0138,1.38,CL05A106MQ5NUNC,SAMSUNG,LCSC,C15525,https://www.lcsc.com/product-detail/C15525.html
 4,100nF,"C4,C5,C6,C7,C11",C0402,5,100,0.0034,0.34,CL05B104KO5NNNC,SAMSUNG,LCSC,C1525,https://www.lcsc.com/product-detail/C1525.html
 5,USBLC6-2P6,D1,SOT-666-6_L1.6-W1.2-P0.50-LS1.6-BL,1,5,0.1572,0.786,USBLC6-2P6,TECH PUBLIC,LCSC,C2827693,https://www.lcsc.com/product-detail/C2827693.html
 6,WS2812B-2020-V6,LED1,LED-SMD_4P-L2.0-W2.0-TL_WS2812B-2020,1,5,0.0923,0.4615,WS2812B-2020-V6,worldsemi,LCSC,C52917434,https://www.lcsc.com/product-detail/C52917434.html
 7,100kΩ,R1,R0402,1,100,0.001,0.1,0402WGF1003TCE,UNI-ROYAL,LCSC,C25741,https://www.lcsc.com/product-detail/C25741.html
-8,0Ω,"R2,R3,R4",R0402,3,100,0.0011,0.11,0402WGF0000TCE,UNI-ROYAL,LCSC,C17168,https://www.lcsc.com/product-detail/C17168.html
-9,ESP32-S3-PICO-1-N8R2,U1,QFN-56_L7.0-W7.0-P0.40-TL-EP4.0,1,1,9.452,9.452,ESP32-S3-PICO-1-N8R2,ESPRESSIF,LCSC,C7558093,https://www.lcsc.com/product-detail/C7558093.html
-10,NCP167BMX330TBG,U2,XDFN-4_L1.0-W1.0-P0.65-BL-EP,1,1,0.6485,0.6485,NCP167BMX330TBG,onsemi,LCSC,C892227,https://www.lcsc.com/product-detail/C892227.html
-11,PCB 12x18.7mm 2 layers 1.2mm ENIG (pack of 5),,,1,1,18.8,18.8,,,JLCPCB,,https://cart.jlcpcb.com/quote
-12,SMT stencil (estimate),,,1,1,7,7,,,JLCPCB,,https://jlcpcb.com/pcb-stencil
-13,Shipping from JLCPCB (EuroPacket),,,,1,10.69,10.69,,,JLCPCB,,https://cart.jlcpcb.com/quote
-14,Shipping from LCSC (estimate),,,,1,10,10,,,LCSC,,https://www.lcsc.com/
-15,Polish VAT 23% on LCSC and JLCPCB orders,,,,1,14.05,14.05,,,,,https://www.lcsc.com/faqs/shipping-delivering/customs-duties-taxes
-16,EU import duty and handling fee (estimate: 7 customs codes x 5 EUR),,,,1,37.4,37.4,,,,,https://jlcpcb.com/help/article/eu-customs-reform-faq
-,Total including shipping,,,,,112.52,112.52,,,,,
+8,6.8nH,R2,R0402,1,50,0.0168,0.84,LQG15HS6N8J02D,muRata,LCSC,C77110,https://www.lcsc.com/product-detail/C77110.html
+9,0Ω,"R3,R4",R0402,2,100,0.0011,0.11,0402WGF0000TCE,UNI-ROYAL,LCSC,C17168,https://www.lcsc.com/product-detail/C17168.html
+10,ESP32-S3-PICO-1-N8R2,U1,QFN-56_L7.0-W7.0-P0.40-TL-EP4.0,1,1,9.452,9.452,ESP32-S3-PICO-1-N8R2,ESPRESSIF,LCSC,C7558093,https://www.lcsc.com/product-detail/C7558093.html
+11,NCP167BMX330TBG,U2,XDFN-4_L1.0-W1.0-P0.65-BL-EP,1,1,0.6485,0.6485,NCP167BMX330TBG,onsemi,LCSC,C892227,https://www.lcsc.com/product-detail/C892227.html
+12,PCB 12x18.7mm 2 layers 1.2mm ENIG (pack of 5),,,1,1,18.8,18.8,,,JLCPCB,,https://cart.jlcpcb.com/quote
+13,SMT stencil (estimate),,,1,1,7,7,,,JLCPCB,,https://jlcpcb.com/pcb-stencil
+14,Shipping from JLCPCB (EuroPacket),,,,1,10.69,10.69,,,JLCPCB,,https://cart.jlcpcb.com/quote
+15,Shipping from LCSC (estimate),,,,1,10,10,,,LCSC,,https://www.lcsc.com/
+16,Polish VAT 23% on LCSC and JLCPCB orders,,,,1,14.29,14.29,,,,,https://www.lcsc.com/faqs/shipping-delivering/customs-duties-taxes
+17,EU import duty and handling fee (estimate: 8 customs codes x 5 EUR),,,,1,42.74,42.74,,,,,https://jlcpcb.com/help/article/eu-customs-reform-faq
+,Total including shipping,,,,,119.18,119.18,,,,,

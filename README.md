@@ -37,16 +37,22 @@ The PCB itself is the USB plug: there is no connector, just four contacts on the
 
 ➡️ [Ordering, assembly, tuning and pin map](hardware/s3a-anchor/v1/README.md)
 
+![S3A Anchor case](enclosure/s3a-anchor/images/case.png)
+
+➡️ [3D-printed case: files, printing and assembly](enclosure/s3a-anchor/README.md) (CAD only, not printed yet)
+
 ## Bill of materials
 
 Every row has a price in USD and a link that ships to Poland. Quantities are the minimum order quantities, so spare parts are included.
 
 | BOM | Cost of one unit, including shipping, VAT and import fees |
 |---|---|
-| [BOM_S3A-Anchor.csv](BOM_S3A-Anchor.csv) | **$269.71** |
-| [BOM_S3A-port.csv](BOM_S3A-port.csv) | **$112.52** |
+| [BOM_S3A-Anchor.csv](BOM_S3A-Anchor.csv) | **$270.76** |
+| [BOM_S3A-port.csv](BOM_S3A-port.csv) | **$119.18** |
 
 Prices were checked on 23 December 2026. Rows marked *estimate* are not shop quotes. Each total assumes a separate order, so ordering both boards together costs less.
+
+Building both? [hardware/LCSC_order_S3A.csv](hardware/LCSC_order_S3A.csv) is a combined shopping list with shared parts merged. Upload it to the LCSC BOM tool. It covers LCSC parts only: PCBs, display, battery and antennas are in the BOM files.
 
 ## Repository layout
 
@@ -54,9 +60,11 @@ Prices were checked on 23 December 2026. Rows marked *estimate* are not shop quo
 BOM_S3A-Anchor.csv    Parts, prices and links for the Anchor
 BOM_S3A-port.csv      Parts, prices and links for the Port
 hardware/
+├── LCSC_order_S3A.csv   Combined LCSC shopping list for both boards
 ├── s3a-port/v1/      EasyEDA source, Gerbers, schematic, build guide
 └── s3a-anchor/v1/    EasyEDA source, Gerbers (main board + NFC antenna), schematic, build guide
 enclosure/
+├── s3a-anchor/       3D-printable screwed case (STL, 3MF, STEP)
 └── s3a-port/         3D-printable USB support and fit-test dummies (STL, 3MF)
 firmware/             Pin maps and flashing notes (firmware is not written yet)
 ```
