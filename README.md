@@ -37,10 +37,6 @@ The PCB itself is the USB plug: there is no connector, just four contacts on the
 
 ➡️ [Ordering, assembly, tuning and pin map](hardware/s3a-anchor/v1/README.md)
 
-![S3A Anchor case](enclosure/s3a-anchor/images/case.png)
-
-➡️ [3D-printed case: files, printing and assembly](enclosure/s3a-anchor/README.md) (CAD only, not printed yet)
-
 ## Bill of materials
 
 Every row has a price in USD and a link that ships to Poland. Quantities are the minimum order quantities, so spare parts are included.
@@ -64,7 +60,6 @@ hardware/
 ├── s3a-port/v1/      EasyEDA source, Gerbers, schematic, build guide
 └── s3a-anchor/v1/    EasyEDA source, Gerbers (main board + NFC antenna), schematic, build guide
 enclosure/
-├── s3a-anchor/       3D-printable screwed case (STL, 3MF, STEP)
 └── s3a-port/         3D-printable USB support and fit-test dummies (STL, 3MF)
 firmware/             Pin maps and flashing notes (firmware is not written yet)
 ```

@@ -49,7 +49,7 @@ The listed battery has a different plug, so its wires have to be joined to the J
    Keep the bottom side cool so its parts stay in place.
 3. Add connectors, SMA sockets and the buzzer last.
 4. Leave C68 and C69 empty.
-5. The vibration motor connects to pads V+ and V−. Its wires go through the holes next to them.
+5. The vibration motor connects to pads V+ and V−. If the motor sits on the back of the board, its wires go through the holes next to them.
 
 ## 3. Check before connecting a battery
 
